@@ -15,4 +15,4 @@ Published by [SweepCoins](https://sweepcoins.com/), a free-to-play sweeps coins 
 
 ## Corrections
 
-The page is one file, `index.html`. If a definition is wrong or out of date, open an issue.
+The page is one file, `public/index.html`. If a definition is wrong or out of date, open an issue.
