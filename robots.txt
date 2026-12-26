@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sweeps-coins-guide.imfaisii009.workers.dev/sitemap.xml
