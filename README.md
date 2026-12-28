@@ -4,7 +4,7 @@ Plain-English meanings of the terms you meet at a US sweepstakes casino: Gold Co
 
 Read it at https://sweeps-coins-guide.imfaisii009.workers.dev/
 
-Published by [SweepCoins](https://sweepcoins.com/), a free-to-play sweeps coins casino for adults 21 and over, operated by Titan Treasure LLC. The examples use its published rules. No purchase necessary. Not available in every state.
+Published by [SweepCoins](https://sweepcoins.com/), a free-to-play sweeps coins casino for adults 21 and over, operated by Sweepcoins LLC. The examples use its published rules. No purchase necessary. Not available in every state.
 
 ## Longer guides
 
